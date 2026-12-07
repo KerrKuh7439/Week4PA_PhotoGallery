@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Kerri Kuhnke - Photo Gallery</string>
+    <string name="gallery_title">My Photo Gallery</string>
+    <string name="student_name">Kerri Kuhnke</string>
+    <string name="gallery_logo">Photo Gallery Logo</string>
+    <string name="back_to_gallery">Back to Gallery</string>
+    <string name="photo_view">Photo View</string>
+    <string name="gallery_instructions">Select a photo to enlarge</string>
+    <string name="vacation_photo">Vacation Photo</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+
+    <style name="Theme.PhotoGallery"
+        parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+
+        <item name="colorPrimary">#007C91</item>
+        <item name="colorPrimaryVariant">#005566</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#007C91</item>
+        <item name="android:statusBarColor">#005566</item>
+
+    </style>
+
+</resources>
